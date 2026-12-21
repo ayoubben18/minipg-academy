@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>minipg academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Source+Code+Pro:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23b7410e'/><text x='16' y='21' font-family='monospace' font-size='13' font-weight='700' fill='white' text-anchor='middle'>mpg</text></svg>">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail" id="rail" aria-label="Lessons"></aside>
+  <div class="lesson-pane" id="lesson">
+    <header class="bar">
+      <button class="menu" id="menu" aria-label="Show lessons">☰</button>
+      <span class="grow"></span>
+      <button class="btn small ws-toggle" id="ws-toggle">Editor</button>
+    </header>
+    <main id="view"><p class="muted">Loading…</p></main>
+  </div>
+  <div class="resizer" id="resizer" role="separator" aria-orientation="vertical" aria-label="Resize the editor" title="Drag to resize the editor. Double-click to hide it."></div>
+  <button class="btn primary small" id="ws-show">Editor</button>
+  <aside class="workspace" id="workspace" aria-label="Your code"></aside>
+</div>
+<!-- Arrowheads shared by every diagram -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahb"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aho"/></marker>
+  </defs>
+</svg>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

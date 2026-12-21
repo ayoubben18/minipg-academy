@@ -1,0 +1,7 @@
+target/
+.DS_Store
+.academy-backups/
+rust-basics/.academy-snippet.rs
+academy/progress*.json
+academy/server.log
+academy/.impeccable/
